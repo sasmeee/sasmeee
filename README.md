@@ -17,7 +17,7 @@
 
 Let's build something amazing together! 🚀
 
-<a href="https://github.com/sasmeee/readme-pals"><img src="https://readme-pals-app.vercel.app/api?pal=ginger" width="100%" alt="Ginger, a small pixel cat walking" /></a>
+<a href="https://github.com/sasmeee/readme-pals"><img src="https://pals.sasmee.dev/api?pal=ginger" width="100%" alt="Ginger, a small pixel cat walking" /></a>
 
 <details>
   <summary>
